@@ -1,11 +1,11 @@
 
 /* Basic Reset */
 :root {
-    --main: #212020;
-    --crimson: #B90C33;
-    --highlight: #C20D3D;
-    --shadow-red: #8F092A;
-    --cream: #FFF0D9;
+    --main: #000000;
+    --crimson: #14213D;
+    --highlight: #FCA311;
+    --shadow-red: #E5E5E5;
+    --cream: #FFFFFF;
 }
 * {
     margin: 0;
@@ -14,7 +14,7 @@
 }
 
 body {
-    background-color: var(--crimson);
+    background-color: var(--main);
     color: var(--cream);
 }
 
